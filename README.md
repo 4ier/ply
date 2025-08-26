@@ -1,4 +1,4 @@
-# Audiox - Universal CLI Audio Player
+# Ply - Universal CLI Audio Player
 
 🎵 A universal command-line audio player that supports multiple media sources with advanced playback controls.
 
@@ -18,26 +18,26 @@
 ./setup.sh
 
 # Play a YouTube video (audio only)
-audiox play "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+ply play "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
 
 # Search and play from Bilibili
-audiox search bilibili "music"
+ply search bilibili "music"
 
 # Interactive mode
-audiox interactive
+ply interactive
 
 # Create and play playlist
-audiox playlist create "my-music"
-audiox playlist add "my-music" "url1" "url2"
-audiox playlist play "my-music"
+ply playlist create "my-music"
+ply playlist add "my-music" "url1" "url2"
+ply playlist play "my-music"
 ```
 
 ## Installation
 
 ### Quick Install
 ```bash
-git clone https://github.com/username/audiox.git
-cd audiox
+git clone https://github.com/4ier/ply.git
+cd ply
 ./setup.sh
 ```
 
@@ -55,60 +55,60 @@ pip install -r requirements.txt
 ### Basic Playback
 ```bash
 # Play URL
-audiox play <url>
+ply play <url>
 
 # Play with controls
-audiox play <url> --interactive
+ply play <url> --interactive
 
 # Background play
-audiox play <url> --background
+ply play <url> --background
 
 # Timer stop (stop after 30 minutes)
-audiox play <url> --timer 30m
+ply play <url> --timer 30m
 ```
 
 ### Search and Discovery
 ```bash
 # Search YouTube
-audiox search youtube "artist song"
+ply search youtube "artist song"
 
 # Search Bilibili
-audiox search bilibili "music"
+ply search bilibili "music"
 
 # Search local files
-audiox search local "*.mp3"
+ply search local "*.mp3"
 ```
 
 ### Playlist Management
 ```bash
 # Create playlist
-audiox playlist create "name"
+ply playlist create "name"
 
 # Add tracks
-audiox playlist add "name" <url1> <url2>
+ply playlist add "name" <url1> <url2>
 
 # Play playlist
-audiox playlist play "name"
+ply playlist play "name"
 
 # List playlists
-audiox playlist list
+ply playlist list
 ```
 
 ### Process Management
 ```bash
 # List playing audio
-audiox ps
+ply ps
 
 # Stop all
-audiox kill --all
+ply kill --all
 
 # Stop specific
-audiox kill <pid>
+ply kill <pid>
 ```
 
 ## Configuration
 
-Configuration file: `~/.config/audiox/config.yaml`
+Configuration file: `~/.config/ply/config.yaml`
 
 ```yaml
 player:
@@ -119,7 +119,7 @@ player:
 sources:
   youtube:
     enabled: true
-    cookies_file: ~/.config/audiox/youtube_cookies.txt
+    cookies_file: ~/.config/ply/youtube_cookies.txt
   bilibili:
     enabled: true
   local:
@@ -129,7 +129,7 @@ sources:
       - ~/Downloads
 
 playlist:
-  directory: ~/.config/audiox/playlists
+  directory: ~/.config/ply/playlists
   format: m3u8
 ```
 

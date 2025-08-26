@@ -14,19 +14,19 @@ def read_requirements():
         return [line.strip() for line in f.readlines() if line.strip() and not line.startswith("#")]
 
 setup(
-    name="audiox",
+    name="ply",
     version="0.1.0",
     description="Universal CLI Audio Player with multi-source support",
     long_description=read_readme(),
     long_description_content_type="text/markdown",
-    author="AudioX Team",
-    author_email="hello@audiox.dev",
-    url="https://github.com/username/audiox",
+    author="4ier",
+    author_email="4ier@users.noreply.github.com",
+    url="https://github.com/4ier/ply",
     packages=find_packages(where="src"),
     package_dir={"": "src"},
     entry_points={
         "console_scripts": [
-            "audiox=audiox.cli:main",
+            "ply=audiox.cli:main",
         ],
     },
     python_requires=">=3.7",
@@ -57,10 +57,10 @@ setup(
         "Topic :: Multimedia :: Sound/Audio :: Players",
         "Environment :: Console",
     ],
-    keywords="audio player cli youtube bilibili music",
+    keywords="ply audio player cli youtube bilibili music universal",
     project_urls={
-        "Bug Reports": "https://github.com/username/audiox/issues",
-        "Source": "https://github.com/username/audiox",
-        "Documentation": "https://audiox.readthedocs.io/",
+        "Bug Reports": "https://github.com/4ier/ply/issues",
+        "Source": "https://github.com/4ier/ply",
+        "Documentation": "https://github.com/4ier/ply#readme",
     },
 )
